@@ -1,3 +1,4 @@
+# KR2: Musarieva
 import os
 import socket
 
